@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1759779091 source:d:\electronica\codeblocks\trabajo practico 1 lee\src\mecanico.cpp
+	"mecanico.h"
+
+1759777539 d:\electronica\codeblocks\trabajo practico 1 lee\include\reparaciones.h
+	<list>
+	"repuestos.h"
+	"mecanico.h"
+
+1759778006 d:\electronica\codeblocks\trabajo practico 1 lee\include\repuestos.h
+	<list>
+	<string>
+
+1759779091 d:\electronica\codeblocks\trabajo practico 1 lee\include\mecanico.h
+
